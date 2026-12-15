@@ -85,6 +85,12 @@ IPL-Data-Analysis-Excel/
 │
 └── README.md
 ```
+## 📁 Project Files Description
+
+| File  | Description |
+|---|---|
+| IPL_Matches_2008-2026 | Complete Excel workbook containing cleaned IPL data, Pivot Tables, and the final interactive IPL Performance Analysis Dashboard |
+| IPL_Matches_Original | Original raw IPL match dataset before data cleaning and analysis |
 
 ## 💡 Skills Demonstrated
 
